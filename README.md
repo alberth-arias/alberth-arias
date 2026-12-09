@@ -23,13 +23,13 @@ I run development as a **multi-agent production setup**: specialised AI coding a
 A cinematic, real-time 3D website for the studio, built by the multi-agent setup above: original 3D assets made in Blender, scroll-driven motion and automated cross-browser testing.  
 `Next.js` `TypeScript` `React Three Fiber` `GSAP` `Blender` `Playwright` · private
 
-**Guardianes del Río** · educational game, in development  
+**Amaru** · educational game, in development  
 A 2D action-platformer inspired by Amazonian legends that teaches children about deforestation, mercury pollution and river conservation.  
 Game design and concept art in progress
 
 **MiTurno** · staff scheduling for a primary-care health facility  
 Web app (installable PWA) and Android app for monthly rosters that were kept in spreadsheets: role-based access, Excel import and export, PDF leave forms and a voice assistant for schedule questions.  
-`JavaScript` `Firebase` `Capacitor` `PWA` · [Google Play](https://play.google.com/store/apps/details?id=pe.centrodesalud.rolturnos) · [case study](case-studies/miturno.md) · source code private
+`JavaScript` `Firebase` `Capacitor` `PWA` · [Google Play](https://play.google.com/store/apps/details?id=pe.centrodesalud.rolturnos) · [showcase](https://github.com/alberth-arias/miturno) · source code private
 
 **Congreso UNAMAD** · academic project  
 Conference registration platform with e-mail account confirmation, paid and free passes, event selection and an admin dashboard.  

@@ -23,13 +23,13 @@ Organizo el desarrollo como una **producción multiagente**: agentes de programa
 Sitio cinematográfico con 3D en tiempo real, hecho con la producción multiagente descrita arriba: modelos propios en Blender, animación guiada por el scroll y pruebas automáticas en varios navegadores.  
 `Next.js` `TypeScript` `React Three Fiber` `GSAP` `Blender` `Playwright` · privado
 
-**Guardianes del Río** · videojuego educativo, en desarrollo  
+**Amaru** · videojuego educativo, en desarrollo  
 Juego de plataformas y acción 2D inspirado en leyendas amazónicas, que enseña a niños sobre la deforestación, la contaminación por mercurio y el cuidado del río.  
 Diseño de juego y arte conceptual en curso
 
 **MiTurno** · gestión de turnos para un establecimiento de salud del primer nivel  
 Aplicación web instalable (PWA) y app Android para los roles mensuales que se llevaban en hojas de cálculo: acceso por roles, importación y exportación a Excel, papeletas en PDF y un asistente de voz para consultar el rol.  
-`JavaScript` `Firebase` `Capacitor` `PWA` · [Google Play](https://play.google.com/store/apps/details?id=pe.centrodesalud.rolturnos) · [caso de estudio](case-studies/miturno.es.md) · código privado
+`JavaScript` `Firebase` `Capacitor` `PWA` · [Google Play](https://play.google.com/store/apps/details?id=pe.centrodesalud.rolturnos) · [vitrina](https://github.com/alberth-arias/miturno/blob/main/README.es.md) · código privado
 
 **Congreso UNAMAD** · proyecto académico  
 Plataforma de inscripción a congresos con confirmación de cuenta por correo, pases gratuitos y de pago, selección de eventos y panel de administración.  
