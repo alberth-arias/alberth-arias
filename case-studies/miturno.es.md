@@ -10,7 +10,7 @@ Un establecimiento de salud del primer nivel arma los roles del personal mes a m
 
 ## Video
 
-[<img src="media/miturno-presentacion.jpg" width="640" alt="Video de presentación de MiTurno (1:51)">](media/miturno-presentacion.mp4)
+[<img src="media/miturno-presentacion.jpg" width="640" alt="Video de presentación de MiTurno (1:51)">](https://cdn.jsdelivr.net/gh/alberth-arias/alberth-arias@27bbbb80e5e7f2017686dcbcf93e3bcfc1d67465/case-studies/media/miturno-presentacion.mp4)
 
 Video de presentación, 1 min 51 s.
 

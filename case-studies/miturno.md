@@ -10,7 +10,7 @@ A primary-care health facility plans its staff rosters month by month in spreads
 
 ## Video
 
-[<img src="media/miturno-presentacion.jpg" width="640" alt="MiTurno presentation video (Spanish, 1:51)">](media/miturno-presentacion.mp4)
+[<img src="media/miturno-presentacion.jpg" width="640" alt="MiTurno presentation video (Spanish, 1:51)">](https://cdn.jsdelivr.net/gh/alberth-arias/alberth-arias@27bbbb80e5e7f2017686dcbcf93e3bcfc1d67465/case-studies/media/miturno-presentacion.mp4)
 
 Presentation video in Spanish, 1 min 51 s.
 
