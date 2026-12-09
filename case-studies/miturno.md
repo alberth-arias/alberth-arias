@@ -1,10 +1,18 @@
 # MiTurno — case study
 
-[Español](miturno.es.md) · Source code is private. This page describes the product without institutional data.
+[Español](miturno.es.md) · **[Get it on Google Play](https://play.google.com/store/apps/details?id=pe.centrodesalud.rolturnos)** · Source code is private; screenshots use sample data.
+
+<img src="media/miturno-portada.png" alt="MiTurno">
 
 ## Context
 
 A primary-care health facility plans its staff rosters month by month in spreadsheets. Shift changes, leave requests, compensations and official commissions are handled on paper forms that need signatures, and staff rely on shared copies to check their own schedule. MiTurno brings the roster and those requests into one application that every staff member can open on their phone.
+
+## Video
+
+[<img src="media/miturno-presentacion.jpg" width="640" alt="MiTurno presentation video (Spanish, 1:51)">](media/miturno-presentacion.mp4)
+
+Presentation video in Spanish, 1 min 51 s.
 
 ## What it does
 
@@ -14,6 +22,12 @@ A primary-care health facility plans its staff rosters month by month in spreads
 - **Excel import and export**, so the roster can still be prepared in the spreadsheet the team already uses.
 - **Voice assistant** that answers schedule questions ("when is my next night shift?"). It never sends or approves anything.
 - **Contract history**, so a staff transfer between contract types applies from a given month without rewriting past months.
+
+## Screens
+
+<p><img src="media/miturno-mi-rol.png" width="190" alt="My roster">&nbsp;<img src="media/miturno-rol-del-area.png" width="190" alt="Area roster">&nbsp;<img src="media/miturno-papeletas.png" width="190" alt="New leave form">&nbsp;<img src="media/miturno-asistente.png" width="190" alt="Voice assistant">&nbsp;</p>
+
+My roster · area roster · leave form · voice assistant
 
 ## Architecture
 
@@ -38,7 +52,7 @@ flowchart LR
 
 ## Status
 
-In use as a pilot. The Android app completed Google Play's closed testing with real users and is in review for production (December 2026).
+Published on [Google Play](https://play.google.com/store/apps/details?id=pe.centrodesalud.rolturnos) in December 2026, after closed testing with real users. The web version runs in any browser, including on iPhone.
 
 ## My role
 

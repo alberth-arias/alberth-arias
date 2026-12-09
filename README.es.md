@@ -29,7 +29,7 @@ Diseño de juego y arte conceptual en curso
 
 **MiTurno** · gestión de turnos para un establecimiento de salud del primer nivel  
 Aplicación web instalable (PWA) y app Android para los roles mensuales que se llevaban en hojas de cálculo: acceso por roles, importación y exportación a Excel, papeletas en PDF y un asistente de voz para consultar el rol.  
-`JavaScript` `Firebase` `Capacitor` `PWA` · código privado · [caso de estudio](case-studies/miturno.es.md)
+`JavaScript` `Firebase` `Capacitor` `PWA` · [Google Play](https://play.google.com/store/apps/details?id=pe.centrodesalud.rolturnos) · [caso de estudio](case-studies/miturno.es.md) · código privado
 
 **Congreso UNAMAD** · proyecto académico  
 Plataforma de inscripción a congresos con confirmación de cuenta por correo, pases gratuitos y de pago, selección de eventos y panel de administración.  

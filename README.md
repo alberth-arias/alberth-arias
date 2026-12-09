@@ -29,7 +29,7 @@ Game design and concept art in progress
 
 **MiTurno** · staff scheduling for a primary-care health facility  
 Web app (installable PWA) and Android app for monthly rosters that were kept in spreadsheets: role-based access, Excel import and export, PDF leave forms and a voice assistant for schedule questions.  
-`JavaScript` `Firebase` `Capacitor` `PWA` · source code private · [case study](case-studies/miturno.md)
+`JavaScript` `Firebase` `Capacitor` `PWA` · [Google Play](https://play.google.com/store/apps/details?id=pe.centrodesalud.rolturnos) · [case study](case-studies/miturno.md) · source code private
 
 **Congreso UNAMAD** · academic project  
 Conference registration platform with e-mail account confirmation, paid and free passes, event selection and an admin dashboard.  

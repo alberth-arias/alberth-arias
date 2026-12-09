@@ -1,10 +1,18 @@
 # MiTurno — caso de estudio
 
-[English](miturno.md) · El código es privado. Esta página describe el producto sin datos institucionales.
+[English](miturno.md) · **[Disponible en Google Play](https://play.google.com/store/apps/details?id=pe.centrodesalud.rolturnos)** · El código es privado; las capturas usan datos de ejemplo.
+
+<img src="media/miturno-portada.png" alt="MiTurno">
 
 ## Contexto
 
 Un establecimiento de salud del primer nivel arma los roles del personal mes a mes en hojas de cálculo. Los cambios de turno, permisos, compensaciones y comisiones se tramitan con papeletas que necesitan firmas, y el personal depende de copias compartidas para revisar su propio horario. MiTurno reúne el rol y esos trámites en una aplicación que cada trabajador puede abrir en su celular.
+
+## Video
+
+[<img src="media/miturno-presentacion.jpg" width="640" alt="Video de presentación de MiTurno (1:51)">](media/miturno-presentacion.mp4)
+
+Video de presentación, 1 min 51 s.
 
 ## Qué hace
 
@@ -14,6 +22,12 @@ Un establecimiento de salud del primer nivel arma los roles del personal mes a m
 - **Importación y exportación a Excel**, para seguir preparando el rol en la hoja que el equipo ya usa.
 - **Asistente de voz** que responde preguntas sobre el horario («¿cuándo es mi próxima guardia nocturna?»). Nunca envía ni aprueba nada.
 - **Historial de condición laboral**, para que una reasignación entre regímenes rija desde un mes sin reescribir los anteriores.
+
+## Pantallas
+
+<p><img src="media/miturno-mi-rol.png" width="190" alt="Mi rol">&nbsp;<img src="media/miturno-rol-del-area.png" width="190" alt="Rol del área">&nbsp;<img src="media/miturno-papeletas.png" width="190" alt="Nueva papeleta">&nbsp;<img src="media/miturno-asistente.png" width="190" alt="Asistente de voz">&nbsp;</p>
+
+Mi rol · rol del área · papeleta · asistente de voz
 
 ## Arquitectura
 
@@ -38,7 +52,7 @@ flowchart LR
 
 ## Estado
 
-En uso como piloto. La app Android completó la prueba cerrada de Google Play con usuarios reales y está en revisión para producción (diciembre de 2026).
+Publicada en [Google Play](https://play.google.com/store/apps/details?id=pe.centrodesalud.rolturnos) en diciembre de 2026, después de una prueba cerrada con usuarios reales. La versión web funciona en cualquier navegador, también en iPhone.
 
 ## Mi rol
 
